@@ -1,0 +1,1 @@
+Because I was the backend: for 41 days I hand-typed 3,847 JSON replies, and at 12:04 Priya sat opposite me in the canteen, opened the app, and got {"status":"ok","lunch":true}.
